@@ -3,8 +3,7 @@ font-size = 14
 font-thicken = true
 font-thicken-strength = 0
 
-font-family = paper mono
-font-feature = zero
+font-family = firamono nerd font
 
 adjust-cell-height = 5%
 
