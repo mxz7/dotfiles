@@ -1,4 +1,12 @@
 {
+  "tabs": {
+    "file_icons": true
+  },
+  "git_panel": {
+    "tree_view": true,
+    "entry_primary_click_action": "file_diff",
+    "group_by": "none"
+  },
   "ui_font_family": ".SystemUIFont",
   "git": {
     "gutter_debounce": 100,
@@ -20,5 +28,5 @@
   "icon_theme": "Base Charmed Icons",
   "buffer_font_features": {
     "calt": false
-  }
+  },
 }
