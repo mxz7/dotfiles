@@ -17,6 +17,7 @@
   },
   "colorize_brackets": false,
   "terminal": {
+    "font_size": 14.0,
     "font_family": "FiraMono Nerd Font",
     "detect_venv": "off"
   },
@@ -25,7 +26,7 @@
   "project_panel": {
     "dock": "left"
   },
-  "theme": "Ayu Mirage",
+  "theme": "Ayu Adjusted Mirage",
   "icon_theme": "Base Charmed Icons",
   "buffer_font_features": {
     "calt": false
