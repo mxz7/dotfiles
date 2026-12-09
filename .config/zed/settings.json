@@ -3,6 +3,7 @@
     "file_icons": true
   },
   "git_panel": {
+    "file_icons": true,
     "tree_view": true,
     "entry_primary_click_action": "file_diff",
     "group_by": "none"
@@ -27,18 +28,27 @@
     "dock": "left"
   },
   "theme": "Ayu Adjusted Mirage",
-  "icon_theme": "Base Charmed Icons",
+  "icon_theme": "Flow Deep",
   "buffer_font_features": {
     "calt": false
   },
-  "file_scan_exclusions": ["**/__pycache__", "**/.ruff_cache", "**/.git", "**/.pytest_cache"],
+  "file_scan_exclusions": [
+    "**/__pycache__",
+    "**/.ruff_cache",
+    "**/.git",
+    "**/.pytest_cache",
+    ".DS_Store"
+  ],
 
-  // formatter stuff
   "prettier": {
     "allowed": false
   },
   "format_on_save": "on",
   "languages": {
+    "Python": {
+      "language_servers": ["ty", "ruff", "!basedpyright"]
+    },
+    // formatter stuff
     "JavaScript": { "formatter": { "language_server": { "name": "oxfmt" } } },
     "TypeScript": { "formatter": { "language_server": { "name": "oxfmt" } } },
     "TSX": { "formatter": { "language_server": { "name": "oxfmt" } } },
