@@ -32,6 +32,7 @@ theme = ayu mirage
 bold-color = bright
 cursor-color = #cccac2
 cursor-text = #1f2430
+background = #1F2430
 
 macos-titlebar-proxy-icon = hidden
 
